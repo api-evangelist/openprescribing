@@ -94,7 +94,13 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Openprescribing Agentic Access](https://apis.io/agentic-access/openprescribing/openprescribing-agentic-access/)
+- [OpenPrescribing Agentic Access](https://apis.io/agentic-access/openprescribing/openprescribing-agentic-access/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Openprescribing Context](https://apis.io/jsonld/openprescribing/openprescribing-context/)
 
 #### Collections (1)
 
@@ -102,18 +108,28 @@ Postman and Open Collection request collections.
 
 - [OpenPrescribing API](https://apis.io/collections/openprescribing/open-openprescribing/)
 
-#### Overlays (1)
+#### Overlays (5)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
-- [Openprescribing Openapi Overlay](https://apis.io/overlays/openprescribing/openprescribing-openapi-overlay/)
+- [OpenPrescribing Measures Api Certification Overlay](https://apis.io/overlays/openprescribing/openprescribing-measures-api-certification-overlay/)
+- [OpenPrescribing Openapi Overlay](https://apis.io/overlays/openprescribing/openprescribing-openapi-overlay/)
+- [OpenPrescribing Reference Api Certification Overlay](https://apis.io/overlays/openprescribing/openprescribing-reference-api-certification-overlay/)
+- [OpenPrescribing Spending Api Certification Overlay](https://apis.io/overlays/openprescribing/openprescribing-spending-api-certification-overlay/)
+- [OpenPrescribing Tariff Api Certification Overlay](https://apis.io/overlays/openprescribing/openprescribing-tariff-api-certification-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [OpenPrescribing API Rules](https://apis.io/rules/openprescribing/openprescribing-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Openprescribing Authentication](https://apis.io/security/openprescribing/openprescribing-authentication/)
-- [Openprescribing Domain Security](https://apis.io/security/openprescribing/openprescribing-domain-security/)
+- [OpenPrescribing Authentication](https://apis.io/security/openprescribing/openprescribing-authentication/)
+- [OpenPrescribing Domain Security](https://apis.io/security/openprescribing/openprescribing-domain-security/)
 
 ## Where to find this API
 
@@ -129,18 +145,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 30.9** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 33.3** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.2 |
-| Contract quality | 45.6 |
-| Contract governance | 4.5 |
-| Operational transparency | 2.6 |
+| Contract quality | 51.7 |
+| Contract governance | 18.2 |
+| Operational transparency | 4.8 |
 | Developer ergonomics | 58.9 |
 | Access clarity | 0.0 |
 
-**Agent readiness 21.9** — agent-aware
+**Agent readiness 28.8** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -150,21 +166,28 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | na |
-| Error Semantics | derived (partial credit) |
+| Error Semantics | verified |
 | OpenAPI Examples | — |
 | Rate Limit Signal | — |
 | Event Surface Described | — |
 | Agent Skills | derived (partial credit) |
 | Well Known Catalog | — |
-| Consent Identity | — |
+| Consent Identity | signal |
 | Agent Card | — |
 | Dry Run Mode | na |
 | Delegated Identity | — |
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 13.3** — Health
+**Regulatory alignment 8.6** — Health
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/openprescribing/](https://apis.io/providers/openprescribing/).
 
